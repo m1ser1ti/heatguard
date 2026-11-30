@@ -54,11 +54,11 @@ struct ForecastView: View {
                          series: .value("Scenario", "No action"))
                     .foregroundStyle(by: .value("Scenario", "No action"))
                 LineMark(x: .value("Minutes", p.minutes), y: .value("°C", p.tempWithSystem),
-                         series: .value("Scenario", "With SmartHeat"))
-                    .foregroundStyle(by: .value("Scenario", "With SmartHeat"))
+                         series: .value("Scenario", "With HeatGuard"))
+                    .foregroundStyle(by: .value("Scenario", "With HeatGuard"))
             }
         }
-        .chartForegroundStyleScale(["No action": Color.orange, "With SmartHeat": Brand.green])
+        .chartForegroundStyleScale(["No action": Color.orange, "With HeatGuard": Brand.green])
         .chartXAxis {
             AxisMarks(values: [0, 60, 120, 180]) { value in
                 AxisGridLine()

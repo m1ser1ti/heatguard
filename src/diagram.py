@@ -98,7 +98,7 @@ def main() -> None:
     ax.text(1.25, 1.77, "Concept hardware", va="center", fontsize=9.5, color=INK)
     ax.text(1.25, 1.32, "(not built yet)", va="center", fontsize=8.5, color=INK2)
 
-    ax.text(0.3, 10.4, "SmartHeat: how it works", fontsize=15, fontweight="bold", color=INK, va="center")
+    ax.text(0.3, 10.4, "HeatGuard: how it works", fontsize=15, fontweight="bold", color=INK, va="center")
     logo = plt.imread(ROOT / "docs" / "brand" / "logo.png")
     ax.imshow(logo, extent=(19.6, 25.2, 9.85, 11.0), aspect="auto", zorder=5)
     ax.set_xlim(0, 25.5)

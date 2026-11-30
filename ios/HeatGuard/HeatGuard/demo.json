@@ -92,14 +92,14 @@
   "alert": {
     "overheat_in_minutes": 120,
     "title": "Overheating soon",
-    "body": "The room will pass 24 °C in 120 min. Keep the window closed: SmartHeat turns the radiator down."
+    "body": "The room will pass 24 °C in 120 min. Keep the window closed: HeatGuard turns the radiator down."
   },
   "advice": [
     {
       "id": "overheat_soon",
       "severity": "warning",
       "title": "Overheating expected",
-      "text": "Without action the room passes 24 °C in about 120 min. SmartHeat is turning the radiator valve down to keep 22 °C."
+      "text": "Without action the room passes 24 °C in about 120 min. HeatGuard is turning the radiator valve down to keep 22 °C."
     },
     {
       "id": "close_window",
@@ -190,7 +190,7 @@
     "Supply curve 95 C at design temperature, 40 C at +8 C, never below 60 C in mild weather (range 55-65)",
     "Open window adds 60 W/K (range 30-90)",
     "Without system: valve always open, window opened above 24 C, closed below 22 C",
-    "With SmartHeat: window kept closed, valve throttled when the 1-hour forecast exceeds 22 C",
+    "With HeatGuard: window kept closed, valve throttled when the 1-hour forecast exceeds 22 C",
     "Forecast error equals the LightGBM 1-hour error measured on ThermBuild test data",
     "Heating season: 5-day mean outdoor temperature at or below +10 C (Astana) / +8 C (Baku)",
     "CO2: coal (IPCC other bituminous, 94.6 t CO2/TJ), generation efficiency 0.85, network losses excluded",

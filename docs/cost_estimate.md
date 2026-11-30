@@ -1,4 +1,4 @@
-# SmartHeat hardware cost estimate (concept)
+# HeatGuard hardware cost estimate (concept)
 
 Prices in US dollars, checked on 18 November 2026. Prices change often, so treat them as a rough guide.
 Hardware is not built yet; this is what a pilot would need.

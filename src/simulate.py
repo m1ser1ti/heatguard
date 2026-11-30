@@ -76,7 +76,7 @@ ASSUMPTIONS = [
     "Supply curve 95 C at design temperature, 40 C at +8 C, never below 60 C in mild weather (range 55-65)",
     "Open window adds 60 W/K (range 30-90)",
     "Without system: valve always open, window opened above 24 C, closed below 22 C",
-    "With SmartHeat: window kept closed, valve throttled when the 1-hour forecast exceeds 22 C",
+    "With HeatGuard: window kept closed, valve throttled when the 1-hour forecast exceeds 22 C",
     "Forecast error equals the LightGBM 1-hour error measured on ThermBuild test data",
     "Heating season: 5-day mean outdoor temperature at or below +10 C (Astana) / +8 C (Baku)",
 ]
@@ -281,7 +281,7 @@ if __name__ == "__main__":
               f"mean {sum(temps) / len(temps):.1f} C, forecast noise std {noise:.3f} C")
         for name, s in savings_range(curve, temps, noise_std=noise).items():
             b, m = s.baseline, s.smart
-            print(f"  {name:4}: without {b.energy_kwh:6.0f} kWh, SmartHeat {m.energy_kwh:6.0f} kWh, "
+            print(f"  {name:4}: without {b.energy_kwh:6.0f} kWh, HeatGuard {m.energy_kwh:6.0f} kWh, "
                   f"saved {s.saved_kwh:5.0f} kWh ({s.saved_pct:4.1f} %) | >24C {b.hours_above(24):5.0f} h -> "
                   f"{m.hours_above(24):3.0f} h | <20C {b.hours_below(20):4.0f} -> {m.hours_below(20):4.0f} h | "
                   f"window open {b.window_hours():5.0f} h")

@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/brand/logo_white.png">
-    <img src="docs/brand/logo.png" width="420" alt="SmartHeat">
+    <img src="docs/brand/logo.png" width="420" alt="HeatGuard">
   </picture>
 </p>
 
@@ -26,7 +26,7 @@ That is wasted energy, wasted money and extra CO₂.
 3. **Act early.** If the room is about to get too hot, a smart valve turns the radiator down before it happens.
 4. **Inform.** An iPhone app shows the room, warns about overheating and shows the energy saved.
 
-![How SmartHeat works](figures/architecture.png)
+![How HeatGuard works](figures/architecture.png)
 
 The forecast model, the simulation and the app work. The sensors and valves are a concept for now.
 
@@ -40,7 +40,7 @@ The forecast model, the simulation and the app work. The sensors and valves are 
 </p>
 
 **Room:** the temperature now, the window, the radiator valve and an overheating alert.
-**Forecast:** the next 3 hours with and without SmartHeat, plus tips.
+**Forecast:** the next 3 hours with and without HeatGuard, plus tips.
 **Savings:** heat, money and CO₂ saved per room and per building, for Astana and Baku.
 A phone notification warns before the room overheats. Full demo video: [docs/media/demo.mp4](docs/media/demo.mp4).
 
@@ -61,7 +61,7 @@ never saw. That is 37-46 % better than a simple "no change" guess.
 **Hardware:** about $55 per room, payback about 15 years in Astana and 10 years in Baku at today's low household
 tariffs (lite kit: 8 and 5 years). See the [cost estimate](docs/cost_estimate.md).
 
-![Room temperature with and without SmartHeat](figures/savings_room_temp.png)
+![Room temperature with and without HeatGuard](figures/savings_room_temp.png)
 
 The savings come from a simulation, not from a real building. The Baku result depends more on assumptions.
 All sources and assumptions are in [SOURCES.md](SOURCES.md).
@@ -89,7 +89,7 @@ Run the tests:
 python3 tests/test_simulate.py -v
 ```
 
-To see the app, open `ios/SmartHeat/SmartHeat.xcodeproj` in Xcode, pick your own team under
+To see the app, open `ios/HeatGuard/HeatGuard.xcodeproj` in Xcode, pick your own team under
 Signing & Capabilities and press Run.
 
 ## What is in this repository
@@ -97,7 +97,7 @@ Signing & Capabilities and press Run.
 | Path | What it is |
 |---|---|
 | `src/` | Python: weather download, data cleaning, forecast model, savings simulation, app data, charts, diagram |
-| `ios/SmartHeat/` | The iPhone app (SwiftUI) |
+| `ios/HeatGuard/` | The iPhone app (SwiftUI) |
 | `figures/` | Charts and result numbers |
 | `docs/` | Cost estimate, app data format, screenshots, demo video, logo |
 | `tests/` | Tests for the simulation |

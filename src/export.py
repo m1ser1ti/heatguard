@@ -1,4 +1,4 @@
-"""Builds demo.json for the SmartHeat app (format: docs/demo_json.md).
+"""Builds demo.json for the HeatGuard app (format: docs/demo_json.md).
 
 Default mode: the room is simulated with the RC model on last winter's real Open-Meteo weather;
 forecast error and MAE come from LightGBM on ThermBuild test data (figures/metrics.json).
@@ -17,7 +17,7 @@ from pathlib import Path
 import simulate as sim
 
 ROOT = Path(__file__).resolve().parents[1]
-APP_JSON = ROOT / "ios" / "SmartHeat" / "SmartHeat" / "demo.json"
+APP_JSON = ROOT / "ios" / "HeatGuard" / "HeatGuard" / "demo.json"
 METRICS = ROOT / "figures" / "metrics.json"
 SUMMARY = ROOT / "figures" / "savings_summary.json"
 SCHEMA_VERSION = 1
@@ -50,7 +50,7 @@ FACTORS = {
 ADVICE = {
     "overheat_soon": ("warning", "Overheating expected",
                       "Without action the room passes {threshold:.0f} °C in about {minutes} min. "
-                      "SmartHeat is turning the radiator valve down to keep {target:.0f} °C."),
+                      "HeatGuard is turning the radiator valve down to keep {target:.0f} °C."),
     "close_window": ("warning", "Keep the window closed",
                      "Opening the window to cool an overheated room throws the heat outside. "
                      "Let the valve reduce the heating instead."),
@@ -152,7 +152,7 @@ def _assemble(room, forecast, over, advice, savings, synthetic: bool, notes: lis
             "overheat_in_minutes": over,
             "title": "Overheating soon",
             "body": (f"The room will pass {OVERHEAT:.0f} °C in {over} min. "
-                     f"Keep the window closed: SmartHeat turns the radiator down.") if over is not None else None,
+                     f"Keep the window closed: HeatGuard turns the radiator down.") if over is not None else None,
         },
         "advice": advice,
         "savings": savings,

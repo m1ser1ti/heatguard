@@ -115,7 +115,7 @@ def feature_importance(metrics: dict) -> None:
 
 
 def savings_room_temp(noise: float) -> None:
-    """Two weeks of the Astana season: the room without the system and with SmartHeat."""
+    """Two weeks of the Astana season: the room without the system and with HeatGuard."""
     times, weather = sim.season_weather("Astana")
     p, curve = sim.RoomParams(), sim.CITIES["Astana"]
     base = sim.run_baseline(p, curve, weather)
@@ -131,7 +131,7 @@ def savings_room_temp(noise: float) -> None:
     ax.text(w.index[0], 24.08, "Overheating 24 °C", fontsize=8.5, color=INK2, va="bottom")
     ax.text(w.index[0], sim_t_min + 0.05, "Target 21-22 °C", fontsize=8.5, color=INK2, va="bottom")
     ax.plot(w.index, w["without"], color=S2, linewidth=1.6, label="Without system (valve open, window to cool down)")
-    ax.plot(w.index, w["smart"], color=S1, label="With SmartHeat (valve follows 1-hour forecast)")
+    ax.plot(w.index, w["smart"], color=S1, label="With HeatGuard (valve follows 1-hour forecast)")
     ax.set_ylabel("Room temperature, °C")
     ax.xaxis.set_major_locator(mdates.DayLocator(interval=2))
     ax.xaxis.set_major_formatter(mdates.DateFormatter("%d %b"))

@@ -2,7 +2,7 @@ import SwiftUI
 import UserNotifications
 
 @main
-struct SmartHeatApp: App {
+struct HeatGuardApp: App {
     @State private var store = DemoStore()
     private let notificationDelegate = ForegroundNotificationDelegate()
 

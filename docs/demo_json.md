@@ -1,7 +1,7 @@
 # demo.json format (schema_version 1)
 
-The single data source for the app. Written by `src/export.py`, read by `ios/SmartHeat/SmartHeat/Models.swift`.
-The file lives at `ios/SmartHeat/SmartHeat/demo.json` and is bundled into the app at build time.
+The single data source for the app. Written by `src/export.py`, read by `ios/HeatGuard/HeatGuard/Models.swift`.
+The file lives at `ios/HeatGuard/HeatGuard/demo.json` and is bundled into the app at build time.
 If a field changes, update both files and `schema_version`.
 
 | Field | Type | Meaning |

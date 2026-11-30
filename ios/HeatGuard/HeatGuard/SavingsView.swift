@@ -41,7 +41,7 @@ struct SavingsView: View {
 
                     Section("Hours above 24 °C") {
                         LabeledContent("Without system", value: hours(s.hoursAbove24.baseline))
-                        LabeledContent("With SmartHeat", value: hours(s.hoursAbove24.smart))
+                        LabeledContent("With HeatGuard", value: hours(s.hoursAbove24.smart))
                     }
                 }
 

@@ -1,6 +1,6 @@
 import SwiftUI
 
-/// Brand colors taken from the SmartHeat logo.
+/// Brand colors taken from the HeatGuard logo.
 enum Brand {
     static let navy = Color(red: 0x14 / 255, green: 0x21 / 255, blue: 0x3D / 255)
     static let blue = Color(red: 0x1E / 255, green: 0x6F / 255, blue: 0xD9 / 255)
@@ -16,6 +16,6 @@ struct LogoMark: View {
             .scaledToFit()
             .frame(width: 30, height: 30)
             .clipShape(RoundedRectangle(cornerRadius: 7, style: .continuous))
-            .accessibilityLabel("SmartHeat")
+            .accessibilityLabel("HeatGuard")
     }
 }

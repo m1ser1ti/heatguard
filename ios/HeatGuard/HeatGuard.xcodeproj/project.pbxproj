@@ -7,13 +7,13 @@
 	objects = {
 
 /* Begin PBXFileReference section */
-		5A0000000000000000000001 /* SmartHeat.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SmartHeat.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		5A0000000000000000000001 /* HeatGuard.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = HeatGuard.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		5A0000000000000000000002 /* SmartHeat */ = {
+		5A0000000000000000000002 /* HeatGuard */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			path = SmartHeat;
+			path = HeatGuard;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -32,7 +32,7 @@
 		5A0000000000000000000004 = {
 			isa = PBXGroup;
 			children = (
-				5A0000000000000000000002 /* SmartHeat */,
+				5A0000000000000000000002 /* HeatGuard */,
 				5A0000000000000000000005 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -40,7 +40,7 @@
 		5A0000000000000000000005 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				5A0000000000000000000001 /* SmartHeat.app */,
+				5A0000000000000000000001 /* HeatGuard.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -48,9 +48,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		5A0000000000000000000006 /* SmartHeat */ = {
+		5A0000000000000000000006 /* HeatGuard */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 5A000000000000000000000A /* Build configuration list for PBXNativeTarget "SmartHeat" */;
+			buildConfigurationList = 5A000000000000000000000A /* Build configuration list for PBXNativeTarget "HeatGuard" */;
 			buildPhases = (
 				5A0000000000000000000007 /* Sources */,
 				5A0000000000000000000003 /* Frameworks */,
@@ -61,13 +61,13 @@
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				5A0000000000000000000002 /* SmartHeat */,
+				5A0000000000000000000002 /* HeatGuard */,
 			);
-			name = SmartHeat;
+			name = HeatGuard;
 			packageProductDependencies = (
 			);
-			productName = SmartHeat;
-			productReference = 5A0000000000000000000001 /* SmartHeat.app */;
+			productName = HeatGuard;
+			productReference = 5A0000000000000000000001 /* HeatGuard.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
@@ -85,7 +85,7 @@
 					};
 				};
 			};
-			buildConfigurationList = 5A000000000000000000000B /* Build configuration list for PBXProject "SmartHeat" */;
+			buildConfigurationList = 5A000000000000000000000B /* Build configuration list for PBXProject "HeatGuard" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -99,7 +99,7 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				5A0000000000000000000006 /* SmartHeat */,
+				5A0000000000000000000006 /* HeatGuard */,
 			);
 		};
 /* End PBXProject section */
@@ -174,7 +174,7 @@
 				DEVELOPMENT_TEAM = X7NY3LXSRQ;
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_CFBundleDisplayName = SmartHeat;
+				INFOPLIST_KEY_CFBundleDisplayName = HeatGuard;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -184,7 +184,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = dev.smartheat.demo;
+				PRODUCT_BUNDLE_IDENTIFIER = dev.heatguard.demo;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
@@ -201,7 +201,7 @@
 				DEVELOPMENT_TEAM = X7NY3LXSRQ;
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_CFBundleDisplayName = SmartHeat;
+				INFOPLIST_KEY_CFBundleDisplayName = HeatGuard;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -211,7 +211,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = dev.smartheat.demo;
+				PRODUCT_BUNDLE_IDENTIFIER = dev.heatguard.demo;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
@@ -222,7 +222,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		5A000000000000000000000A /* Build configuration list for PBXNativeTarget "SmartHeat" */ = {
+		5A000000000000000000000A /* Build configuration list for PBXNativeTarget "HeatGuard" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				5A000000000000000000000E /* Debug */,
@@ -231,7 +231,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		5A000000000000000000000B /* Build configuration list for PBXProject "SmartHeat" */ = {
+		5A000000000000000000000B /* Build configuration list for PBXProject "HeatGuard" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				5A000000000000000000000C /* Debug */,
